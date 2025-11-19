@@ -1,0 +1,7 @@
+# Ignore nested repository metadata to avoid pushing large pack files
+/vendor/raylib/.git
+/vendor/raylib/.git/**
+
+# Typical editor/temp files (harmless to ignore)
+*.swp
+.DS_Store
